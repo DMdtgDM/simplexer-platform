@@ -79,7 +79,7 @@ const SITE_JSONLD = {
       email: 'hello@simplexer.et',
       description: SITE_DESCRIPTION,
       areaServed: { '@type': 'Country', name: 'Ethiopia' },
-      sameAs: ['https://t.me/simplexeret', 'https://t.me/simplexer101'],
+      sameAs: ['https://t.me/simplexeret'],
     },
     {
       '@type': 'WebSite',

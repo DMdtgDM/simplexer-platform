@@ -34,8 +34,8 @@ export function HomeContent({ lessons, stats }: { lessons: Lesson[]; stats: Stat
             <h1 className="mt-5 font-heading text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-4xl">{t('tagline')}</h1>
             <p className="mt-4 max-w-xl text-base text-white/85 sm:text-lg">{t('heroSub')}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href="/formal" variant="secondary">{t('studyByGrade')} <ArrowRight size={16} /></ButtonLink>
-              <ButtonLink href="/interests" className="border border-white/40 bg-white/10 text-white backdrop-blur hover:bg-white/20">{t('exploreInterests')}</ButtonLink>
+              <ButtonLink href="/requests" variant="secondary">{t('requestATutorBtn')} <ArrowRight size={16} /></ButtonLink>
+              <ButtonLink href="/formal" className="border border-white/40 bg-white/10 text-white backdrop-blur hover:bg-white/20">{t('studyByGrade')}</ButtonLink>
             </div>
           </div>
 
@@ -131,7 +131,7 @@ export function HomeContent({ lessons, stats }: { lessons: Lesson[]; stats: Stat
         </div>
       </section>
 
-      <a href="https://t.me/simplexer101" target="_blank" rel="noreferrer" className="group flex items-center gap-4 rounded-2xl border border-secondary/30 bg-secondary/10 p-5 transition hover:bg-secondary/20">
+      <a href="https://t.me/simplexeret" target="_blank" rel="noreferrer" className="group flex items-center gap-4 rounded-2xl border border-secondary/30 bg-secondary/10 p-5 transition hover:bg-secondary/20">
         <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-secondary text-white"><Send size={22} /></span>
         <span><span className="block font-heading text-lg font-bold text-textneutral">{t('joinTelegram')}</span><span className="block text-sm text-gray-600">{t('joinTelegramSub')}</span></span>
         <ArrowRight className="ml-auto text-gray-400 transition-transform group-hover:translate-x-1" />
