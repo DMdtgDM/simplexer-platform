@@ -5,6 +5,7 @@ import { Breadcrumb } from '@/components/Breadcrumb';
 import { Badge } from '@/components/Badge';
 import { ButtonLink } from '@/components/Button';
 import { ProgressBar } from '@/components/ProgressBar';
+import { RecommendedVideos } from '@/components/RecommendedVideos';
 import { useLocale } from '@/components/LocaleProvider';
 import { CheckCircle2, Clock } from 'lucide-react';
 import type { Category, Course, Lesson } from '@/lib/types';
@@ -100,6 +101,7 @@ export function CourseOverviewContent({
           );
         })}
       </div>
+      <RecommendedVideos courseSlug={course.slug} />
     </div>
   );
 }
