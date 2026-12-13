@@ -17,7 +17,7 @@ export function InterestsLandingContent({ categories, courseCounts }: { categori
       </header>
       <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {categories.length === 0 && <p className="text-sm text-gray-400">{t('noCategoriesYet')}</p>}
-        {categories.map((category) => {
+        {categories.filter((category) => (courseCounts[category.id] ?? 0) > 0).map((category) => {
           const Icon = iconFor(category.icon);
           return (
             <CardLink key={category.id} href={`/interests/${category.slug}`} className="flex items-center gap-5 hover:!border-secondary/60">
