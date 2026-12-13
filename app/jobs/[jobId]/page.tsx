@@ -135,7 +135,7 @@ export default async function JobPage(
             <p className="mt-1 text-sm text-white/85">{job.grade ? `${job.grade} · ` : ''}{job.mode}{job.mode === 'In person' && (job.city || job.area) ? ` · ${[job.area, job.city].filter(Boolean).join(', ')}` : ''} · {t('forLabel')} {job.poster_name}</p>
           </div>
           <div className="rounded-2xl bg-white/15 px-4 py-2 text-center backdrop-blur">
-            <p className="font-heading text-xl font-extrabold">{job.budget} ETB</p>
+            {job.budget > 0 ? (<p className="font-heading text-xl font-extrabold">{job.budget} ETB</p>) : (<p className="font-heading text-base font-extrabold">{t('budgetToDiscuss')}</p>)}
             <p className="text-[11px] text-white/80">{t('perSession')} · {job.sessions_per_week}x/week</p>
           </div>
         </div>
@@ -152,7 +152,7 @@ export default async function JobPage(
             [t('whenLabel'), job.schedule || t('toAgree')],
             [t('sessionsLabel'), t('perWeekText').replace('{n}', String(job.sessions_per_week))],
             [t('languageLabel'), job.language],
-            [t('budgetLabel'), `${job.budget} ETB ${t('perSession')}`],
+            [t('budgetLabel'), job.budget > 0 ? `${job.budget} ETB ${t('perSession')}` : t('budgetToDiscuss')],
             [t('forLabel'), job.poster_name],
             [t('tutorLabel'), job.gender_pref === 'male' ? t('maleOnly') : job.gender_pref === 'female' ? t('femaleOnly') : t('maleOrFemale')],
             ...(isPoster ? [[t('parentPhone'), connectCard?.parent_phone || t('notGiven')]] as [string, string][] : []),
