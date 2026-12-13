@@ -118,7 +118,7 @@ export default async function JobsPage(
                     </p>
                   </div>
                   <div className="text-right">
-                    <p className="font-heading text-lg font-extrabold text-primary">{j.budget} <span className="text-xs font-semibold">ETB</span></p>
+                    {j.budget > 0 ? (<p className="font-heading text-lg font-extrabold text-primary">{j.budget} <span className="text-xs font-semibold">ETB</span></p>) : (<p className="text-sm font-semibold text-gray-500">{t('budgetToDiscuss')}</p>)}
                     <p className="text-[11px] text-gray-400">{t('perSession')}</p>
                     <span className={`mt-1 inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold ${j.status === 'open' ? 'bg-green-100 text-green-700' : j.status === 'filled' ? 'bg-blue-100 text-blue-700' : 'bg-gray-200 text-gray-500'}`}>
                       {j.status === 'open' ? t('openApplyNow') : j.status === 'filled' ? t('tutorFound') : t('closed')}
