@@ -5,6 +5,7 @@ import { Breadcrumb } from '@/components/Breadcrumb';
 import { Button, ButtonLink } from '@/components/Button';
 import { LessonContentRenderer } from '@/components/LessonContentRenderer';
 import { YouTubeEmbed } from '@/components/YouTubeEmbed';
+import { RecommendedVideos } from '@/components/RecommendedVideos';
 import { BookmarkButton } from '@/components/BookmarkButton';
 import { useLocale } from '@/components/LocaleProvider';
 import { markLessonComplete } from '@/lib/actions/learning';
@@ -119,7 +120,7 @@ export function LessonPageContent({
       )}
 
       <a
-        href="https://t.me/simplexer101"
+        href="https://t.me/simplexeret"
         target="_blank"
         rel="noreferrer"
         className="mt-4 flex items-center gap-3 rounded-xl border border-dashed border-gray-200 p-3 text-sm text-gray-500 hover:border-secondary/40 hover:text-secondary-dark"
@@ -127,6 +128,8 @@ export function LessonPageContent({
         <Send size={16} className="shrink-0" />
         <span>{t('askTelegram')}</span>
       </a>
+
+      <RecommendedVideos courseSlug={breadcrumb?.track === 'interest' ? breadcrumb.course.slug : null} />
 
       {/* Progress / quiz actions */}
       <div className="mt-8 flex flex-col gap-3 rounded-2xl border border-gray-100 bg-white p-4 shadow-card">
