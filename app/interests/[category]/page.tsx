@@ -3,7 +3,7 @@ import { getCategoryBySlug, getCoursesForCategory } from '@/lib/queries/courses'
 import { getLessonsForCourse } from '@/lib/queries/lessons';
 import { CourseListContent } from './CourseListContent';
 
-export const revalidate = 3600;
+export const revalidate = 300;
 
 export default async function CategoryPage(props: { params: Promise<{ category: string }> }) {
   const params = await props.params;
