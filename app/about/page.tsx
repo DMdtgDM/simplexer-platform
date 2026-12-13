@@ -10,9 +10,9 @@ export default function AboutPage() {
         skill outside the classroom.
       </p>
       <p>
-        <strong>Our mission:</strong> "All Subjects Is Our Aim" — እንወቅ. We believe every student
-        deserves organized, exam-relevant study material and a place to practice, track progress,
-        and keep learning, all without burning through an entire data bundle.
+        <strong>Our mission:</strong> ታማኝ አስጠኚ ለልጅዎ — a trusted home tutor for your child, matched
+        personally by our team in Addis Ababa, plus organized, exam-relevant study material every
+        student can practice with, all without burning through an entire data bundle.
       </p>
       <h2 className="font-heading">Why we started on Telegram</h2>
       <p>
@@ -32,8 +32,8 @@ export default function AboutPage() {
       <h2 className="font-heading">Get in touch</h2>
       <p>
         Reach us on Telegram at{' '}
-        <a href="https://t.me/simplexer101" target="_blank" rel="noreferrer">
-          t.me/simplexer101
+        <a href="https://t.me/simplexeret" target="_blank" rel="noreferrer">
+          t.me/simplexeret
         </a>{' '}
         or by email at hello@simplexer.et.
       </p>
