@@ -59,8 +59,8 @@ export default function PrivacyPage() {
       <h2 className="font-heading">Contact us</h2>
       <p>
         Reach us on Telegram at{' '}
-        <a href="https://t.me/simplexer101" target="_blank" rel="noreferrer">
-          t.me/simplexer101
+        <a href="https://t.me/simplexeret" target="_blank" rel="noreferrer">
+          t.me/simplexeret
         </a>{' '}
         or by email at hello@simplexer.et.
       </p>
