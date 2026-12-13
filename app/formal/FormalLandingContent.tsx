@@ -17,7 +17,7 @@ export function FormalLandingContent({ grades, subjectCounts }: { grades: Grade[
       </header>
       <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {grades.length === 0 && <p className="text-sm text-gray-400">{t('noGradesYet')}</p>}
-        {grades.map((grade) => {
+        {grades.filter((grade) => (subjectCounts[grade.id] ?? 0) > 0).map((grade) => {
           const count = subjectCounts[grade.id] ?? 0;
           const num = grade.name.match(/\d+/)?.[0];
           return (
